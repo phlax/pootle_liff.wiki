@@ -15,6 +15,11 @@ Web
 - Indexing of files/groups/units to flatten schema
 - question of how to deal with XLIFF with multiple `<file>` sections - ie mapping file/headers to Pootle TP structure
 
+Useful links
+------------
+
+- XLIFF docs - https://wiki.oasis-open.org/xliff/
+
 Toolkit
 -------
 
