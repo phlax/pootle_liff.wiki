@@ -5,9 +5,13 @@ Web
 
 - XLIFF2 db schema
 - de/serialization to/from db
-- implement version history/submissions in XLIFF or adapters to de/serialize?
+- implement existing features in XLIFF or adapters to de/serialize?
+  - version history
+  - submissions
+  - TM
 - Pootle layer to provide ~existing functionality against new architecture
 - Indexing of files/groups/units to flatten schema
+- question of how to deal with XLIFF with multiple `<file>` sections - ie mapping file/headers to Pootle TP structure
 
 Toolkit
 -------
