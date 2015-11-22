@@ -1,7 +1,6 @@
 # Project X(LIFF)
 
-Web
----
+## Web
 
 - [XLIFF2 db schema](../blob/master/pootle_xliff/models.py)
 - de/serialization to/from db
@@ -15,8 +14,7 @@ Web
 - Indexing of files/groups/units to flatten schema
 - question of how to deal with XLIFF with multiple `<file>` sections - ie mapping file/headers to Pootle TP structure
 
-Toolkit
--------
+## Toolkit
 
 - [XLIFF based ttk](../blob/master/pootle_xliff/xttk/__init__.py) - ie objectification closer to XLIFF rather than PO
 - currently ttk supports XLIFF1.2 and converting to/from that format
@@ -27,8 +25,9 @@ Toolkit
 - write tests to ensure integrity of OTHER_FORMAT > XLIFF > OTHER_FORMAT - with as many OTHER_FORMAT src files as poss
 - currently no documented standards for converting XLIFF 2 - but some for [XLIFF 1.2](http://docs.oasis-open.org/xliff/v1.2/xliff-profile-po/xliff-profile-po-1.2-cd02.html)
 
-Problems
---------
+## Problems
+
+### Plurals
 
 - Plural handling in XLIFF is unspecified 
   - additional elements can be defined and added, eg:
@@ -47,11 +46,10 @@ Problems
 ```
   - this is the suggested way to handle plural forms in XLIFF1.2:
     - http://docs.oasis-open.org/xliff/v1.2/xliff-profile-po/xliff-profile-po-1.2-cd02.html#s.detailed_mapping.tu.plural
+  - https://wiki.oasis-open.org/xliff/XLIFF2.0/Feature/Plural%20Entries
 
-
-
-- Alternate translations:
-  - XLIFF1.2 had a `<trans-alt />`
+### Alternate translations:
+  - XLIFF1.2 had a `<trans-alt />` 
 
 Useful links
 ------------
