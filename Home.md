@@ -24,3 +24,4 @@ Toolkit
 - [XSLT stylesheets](../blob/master/pootle_xliff/xttk/xslt/xslt_1_2.xslt) to convert between XLIFF version formats and potentially XLIFF dialects
 - XSLT can also be used for converting to/from other XML formats - ie Java XML
 - ideally native XLIFF2 <> OTHER_FORMAT converters
+- write tests to ensure integrity of OTHER_FORMAT > XLIFF > OTHER_FORMAT - with as many OTHER_FORMAT src files as poss
