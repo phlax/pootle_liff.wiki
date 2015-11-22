@@ -27,6 +27,31 @@ Toolkit
 - write tests to ensure integrity of OTHER_FORMAT > XLIFF > OTHER_FORMAT - with as many OTHER_FORMAT src files as poss
 - currently no documented standards for converting XLIFF 2 - but some for [XLIFF 1.2](http://docs.oasis-open.org/xliff/v1.2/xliff-profile-po/xliff-profile-po-1.2-cd02.html)
 
+Problems
+--------
+
+- Plural handling in XLIFF is unspecified 
+  - additional elements can be defined and added, eg:
+```
+<pootle:plural type="x">
+  <xliff:segment>
+   <xliff:source>SOURCE</xliff:source>
+   <xliff:target />
+</pootle:plural>
+```
+  - another alternative is to use the id attribute to signify alternate forms:
+```
+<unit id="unit_id[0]" />
+<unit id="unit_id[1]" />
+<unit id="unit_id[many]" />
+```
+    - this is the suggested way to handle plural forms in XLIFF1.2:
+       - http://docs.oasis-open.org/xliff/v1.2/xliff-profile-po/xliff-profile-po-1.2-cd02.html#s.detailed_mapping.tu.plural
+
+
+
+- Alternate translations:
+  - XLIFF1.2 had a `<trans-alt />`
 
 Useful links
 ------------
