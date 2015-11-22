@@ -45,8 +45,8 @@ Problems
 <unit id="unit_id[1]" />
 <unit id="unit_id[many]" />
 ```
-    - this is the suggested way to handle plural forms in XLIFF1.2:
-       - http://docs.oasis-open.org/xliff/v1.2/xliff-profile-po/xliff-profile-po-1.2-cd02.html#s.detailed_mapping.tu.plural
+  - this is the suggested way to handle plural forms in XLIFF1.2:
+    - http://docs.oasis-open.org/xliff/v1.2/xliff-profile-po/xliff-profile-po-1.2-cd02.html#s.detailed_mapping.tu.plural
 
 
 
