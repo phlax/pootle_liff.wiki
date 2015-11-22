@@ -70,7 +70,9 @@
     - http://www.oasis-open.org/committees/xliff/documents/xliff-specification.htm#alt
   - afaict the current way is using `<mtc:match />` extension:
     - http://docs.oasis-open.org/xliff/xliff-core/v2.0/xliff-core-v2.0.html#matches
-    
+
+### Monolingual formats
+
 
 Useful links
 ------------
