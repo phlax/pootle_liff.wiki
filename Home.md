@@ -2,8 +2,13 @@
 
 ## Components
 
-- [PyLIFF](/phlax/pyliff)
-- [DjangoLIFF](/phlax/djangoliff)
+- [PyLIFF](/phlax/pyliff) (pyliff means bland or blunt in Welsh!)
+- [DjangoLIFF](/phlax/django_liff)
+- [PootleLIFF](/phlax/pootle_liff)
+
+other?
+- PoLIFF
+- PropsLIFF
 
 
 ## Web
