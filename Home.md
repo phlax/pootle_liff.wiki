@@ -15,11 +15,6 @@ Web
 - Indexing of files/groups/units to flatten schema
 - question of how to deal with XLIFF with multiple `<file>` sections - ie mapping file/headers to Pootle TP structure
 
-Useful links
-------------
-
-- XLIFF docs - https://wiki.oasis-open.org/xliff/
-
 Toolkit
 -------
 
@@ -31,3 +26,9 @@ Toolkit
 - ideally native XLIFF2 <> OTHER_FORMAT converters
 - write tests to ensure integrity of OTHER_FORMAT > XLIFF > OTHER_FORMAT - with as many OTHER_FORMAT src files as poss
 - currently no documented standards for converting XLIFF 2 - but some for [XLIFF 1.2](http://docs.oasis-open.org/xliff/v1.2/xliff-profile-po/xliff-profile-po-1.2-cd02.html)
+
+
+Useful links
+------------
+
+- XLIFF docs - https://wiki.oasis-open.org/xliff/
