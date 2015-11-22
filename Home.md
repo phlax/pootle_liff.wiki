@@ -25,3 +25,4 @@ Toolkit
 - XSLT can also be used for converting to/from other XML formats - ie Java XML
 - ideally native XLIFF2 <> OTHER_FORMAT converters
 - write tests to ensure integrity of OTHER_FORMAT > XLIFF > OTHER_FORMAT - with as many OTHER_FORMAT src files as poss
+- currently no documented standards for converting XLIFF 2 - but some for [XLIFF 1.2](http://docs.oasis-open.org/xliff/v1.2/xliff-profile-po/xliff-profile-po-1.2-cd02.html)
