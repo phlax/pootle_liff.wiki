@@ -6,10 +6,15 @@
 - [DjangoLIFF](/phlax/django_liff)
 - [PootleLIFF](/phlax/pootle_liff)
 
-other?
+#### other?
 - PoLIFF
 - PropsLIFF
 
+
+#### ttk2
+- provide way to register above as plugins
+- allow comparison/diffing between formats Pootle <> PO, XLIFF <> PO, PO <> properties etc, or 2 files of same format
+- serialization to plugin formats
 
 ## Web
 
