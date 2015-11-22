@@ -49,7 +49,11 @@
   - https://wiki.oasis-open.org/xliff/XLIFF2.0/Feature/Plural%20Entries
 
 ### Alternate translations:
-  - XLIFF1.2 had a `<trans-alt />` 
+  - XLIFF1.1 had a `<alt-trans />` 
+    - http://www.oasis-open.org/committees/xliff/documents/xliff-specification.htm#alt
+  - afaict the current way is using `<mtc:match />` extension:
+    - http://docs.oasis-open.org/xliff/xliff-core/v2.0/xliff-core-v2.0.html#matches
+    
 
 Useful links
 ------------
