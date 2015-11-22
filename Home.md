@@ -7,7 +7,9 @@ Web
 - de/serialization to/from db
 - implement existing features in XLIFF or adapters to de/serialize?
   - version history
+  - comments
   - submissions
+  - suggestions
   - TM
 - Pootle layer to provide ~existing functionality against new architecture
 - Indexing of files/groups/units to flatten schema
