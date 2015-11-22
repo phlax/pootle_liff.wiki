@@ -21,7 +21,7 @@ Toolkit
 - [XLIFF based ttk](../blob/master/pootle_xliff/xttk/__init__.py) - ie objectification closer to XLIFF rather than PO
 - currently ttk supports XLIFF1.2 and converting to/from that format
   - as stop-gap its possible to convert OTHER_FORMAT > (PO) > XLIFF1.2 > XSLT to XLIFF2
-- [XSLT stylesheets](../blob/master/pootle_xliff/xttk/xslt/xslt_1_2.xslt) to convert between XLIFF version formats and potentially XLIFF dialects
+- [XSLT stylesheets](../blob/master/pootle_xliff/xttk/xslt/xliff_1_2.xslt) to convert between XLIFF version formats and potentially XLIFF dialects
 - XSLT can also be used for converting to/from other XML formats - ie Java XML
 - ideally native XLIFF2 <> OTHER_FORMAT converters
 - write tests to ensure integrity of OTHER_FORMAT > XLIFF > OTHER_FORMAT - with as many OTHER_FORMAT src files as poss
