@@ -1,5 +1,11 @@
 # Project X(LIFF)
 
+## Components
+
+- [PyLIFF](/phlax/pyliff)
+- [DjangoLIFF](/phlax/djangoliff)
+
+
 ## Web
 
 - [XLIFF2 db schema](../blob/master/pootle_xliff/models.py)
