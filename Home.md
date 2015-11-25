@@ -19,7 +19,7 @@
 
 ## Web
 
-- [XLIFF2 db schema](../blob/master/pootle_xliff/models.py)
+- [XLIFF2 db schema](../blob/master/pootle_liff/models.py)
 - de/serialization to/from db
 - implement existing features in XLIFF or adapters to de/serialize?
   - version history
